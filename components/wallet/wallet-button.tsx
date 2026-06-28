@@ -101,8 +101,8 @@ export function WalletButton() {
     }))
   }, [bnbAddress, isBnbConnected])
 
-  const metaMaskConnector = connectors.find((connector) => connector.id === 'injected')
-  const walletConnectConnector = connectors.find((connector) => connector.id === 'walletConnect')
+  const metaMaskConnector = connectors.find((connector: any) => connector.id === 'injected')
+  const walletConnectConnector = connectors.find((connector: any) => connector.id === 'walletConnect')
 
   const handleConnectBnb = useCallback(async (kind: BnbConnectorKind) => {
     const connector = kind === 'walletconnect' ? walletConnectConnector : metaMaskConnector

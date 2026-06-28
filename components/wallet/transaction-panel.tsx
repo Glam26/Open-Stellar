@@ -46,8 +46,8 @@ export function TransactionPanel() {
     ]);
   };
 
-  const metaMaskConnector = connectors.find((connector) => connector.id === 'injected');
-  const walletConnectConnector = connectors.find((connector) => connector.id === 'walletConnect');
+  const metaMaskConnector = connectors.find((connector: any) => connector.id === 'injected');
+  const walletConnectConnector = connectors.find((connector: any) => connector.id === 'walletConnect');
 
   const openBnbWalletModal = async (kind: 'metamask' | 'walletconnect' = 'metamask') => {
     try {
